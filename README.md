@@ -6,7 +6,7 @@ Authors: Trent Pearce, Bradley Allf, Constanza Arévalo, Veronica Yovovich, Sara
 
 Data: https://doi.org/10.5281/zenodo.25305597
 
-Models iNaturalist observation effort in United States census tracts, 2020 to 2024.
+Models iNaturalist participation in United States census tracts, 2020 to 2024.
 
 ## Reproducing the analysis
 
